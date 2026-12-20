@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-20T07:32:08.206170+00:00",
-  "generated_at_br": "20/12/2026 04:32",
+  "generated_at": "2026-12-20T14:01:16.838785+00:00",
+  "generated_at_br": "20/12/2026 11:01",
   "cbbi": {
     "confidence": {
       "label": "CBBI (confiança de topo)",
-      "score": 19.1,
+      "score": 19.7,
       "as_of": 1797638400
     },
     "confidence2": {
       "label": "Confidence2",
-      "score": 7.7,
+      "score": 8.1,
       "as_of": 1797638400
     },
     "picycle": {
@@ -44,12 +44,12 @@
     },
     "puell": {
       "label": "Múltiplo de Puell",
-      "score": 35.9,
+      "score": 40.8,
       "as_of": 1797638400
     },
     "puell2": {
       "label": "Puell2",
-      "score": 25.9,
+      "score": 29.5,
       "as_of": 1797638400
     },
     "2yma": {
@@ -99,22 +99,22 @@
     },
     "woobull2": {
       "label": "Woobull2",
-      "score": -0.0,
+      "score": -0.1,
       "as_of": 1797638400
     }
   },
   "models": {
-    "price": 46425,
+    "price": 47076,
     "ath": 124824.4537,
-    "drawdown_from_ath": -62.80776833073374,
+    "drawdown_from_ath": -62.28623590603385,
     "ma200": 68890.961467,
-    "mayer_multiple": 0.67389101576465,
+    "mayer_multiple": 0.6833407314622869,
     "ma730": 87230.80415643836,
-    "ma730_multiple": 0.5322087816219386,
+    "ma730_multiple": 0.5396717415968634,
     "ma111": 71818.82263063063,
     "pi_cycle_top_line": 143796.72323657142,
     "pi_cycle_gap_pct": -50.055313491062115,
-    "ytd_pct": -47.651339605094876,
+    "ytd_pct": -46.91727438340219,
     "stoch_rsi": {
       "value": 92.7,
       "k": 92.7,
@@ -127,17 +127,17 @@
     "last_halving": "2024-04-20",
     "days_since_halving": 974,
     "next_halving_block": 1050000,
-    "blocks_to_halving": 69104,
+    "blocks_to_halving": 69066,
     "est_next_halving": "2028-04-13"
   },
   "market": {
     "btc": {
-      "price": 46425,
-      "chg24h": -1.4223,
-      "chg7d": -3.977,
-      "chg30d": -24.8394,
-      "chg1y": -47.314,
-      "mcap": 934144065777
+      "price": 47076,
+      "chg24h": -0.4393,
+      "chg7d": -1.3339,
+      "chg30d": -23.4339,
+      "chg1y": -46.6042,
+      "mcap": 947723424077
     },
     "alts": [
       {
@@ -145,105 +145,105 @@
         "name": "Ethereum",
         "note": null,
         "vs_btc_focus": false,
-        "price": 1542.77,
-        "mcap": 188684845873,
-        "chg24h": -1.50909,
-        "chg7d": 3.9646,
-        "chg30d": -11.1191,
-        "chg1y": -48.109,
-        "price_btc": 0.03321039,
-        "chg7d_btc": 3.9646,
-        "chg30d_btc": -11.1191
+        "price": 1564.14,
+        "mcap": 191375810597,
+        "chg24h": 0.09668,
+        "chg7d": 6.2944,
+        "chg30d": -9.9855,
+        "chg1y": -47.6368,
+        "price_btc": 0.03314567,
+        "chg7d_btc": 6.2944,
+        "chg30d_btc": -9.9855
       },
       {
         "symbol": "BNB",
         "name": "BNB",
         "note": null,
         "vs_btc_focus": false,
-        "price": 450.25,
-        "mcap": 59203571047,
-        "chg24h": -0.91296,
-        "chg7d": -1.1378,
-        "chg30d": -21.1252,
-        "chg1y": -47.2041,
-        "price_btc": 0.00969144,
-        "chg7d_btc": -1.1378,
-        "chg30d_btc": -21.1252
+        "price": 455.72,
+        "mcap": 59952050059,
+        "chg24h": 0.17162,
+        "chg7d": 1.218,
+        "chg30d": -19.6431,
+        "chg1y": -46.5422,
+        "price_btc": 0.00965649,
+        "chg7d_btc": 1.218,
+        "chg30d_btc": -19.6431
       },
       {
         "symbol": "SOL",
         "name": "Solana",
         "note": null,
         "vs_btc_focus": false,
-        "price": 59.51,
-        "mcap": 35455936574,
-        "chg24h": -1.08587,
-        "chg7d": 2.4524,
-        "chg30d": -18.1618,
-        "chg1y": -52.9293,
-        "price_btc": 0.00128093,
-        "chg7d_btc": 2.4524,
-        "chg30d_btc": -18.1618
+        "price": 61.28,
+        "mcap": 36525034546,
+        "chg24h": 1.68759,
+        "chg7d": 6.5677,
+        "chg30d": -13.7934,
+        "chg1y": -51.4401,
+        "price_btc": 0.00129858,
+        "chg7d_btc": 6.5677,
+        "chg30d_btc": -13.7934
       },
       {
         "symbol": "HYPE",
         "name": "Hyperliquid",
         "note": null,
         "vs_btc_focus": false,
-        "price": 65.82,
-        "mcap": 15488005884,
-        "chg24h": -0.45266,
-        "chg7d": 7.5782,
-        "chg30d": 0.815,
-        "chg1y": 168.2825,
-        "price_btc": 0.00141685,
-        "chg7d_btc": 7.5782,
-        "chg30d_btc": 0.815
+        "price": 67.01,
+        "mcap": 15776878850,
+        "chg24h": 1.57005,
+        "chg7d": 9.9214,
+        "chg30d": 5.8798,
+        "chg1y": 170.7525,
+        "price_btc": 0.00142003,
+        "chg7d_btc": 9.9214,
+        "chg30d_btc": 5.8798
       },
       {
         "symbol": "ZEC",
         "name": "Zcash",
         "note": null,
         "vs_btc_focus": false,
-        "price": 668.04,
-        "mcap": 11415949716,
-        "chg24h": -2.37983,
-        "chg7d": -8.4185,
-        "chg30d": -21.7054,
-        "chg1y": 51.4719,
-        "price_btc": 0.01438203,
-        "chg7d_btc": -8.4185,
-        "chg30d_btc": -21.7054
+        "price": 701.32,
+        "mcap": 12001420283,
+        "chg24h": 4.81588,
+        "chg7d": -2.6547,
+        "chg30d": -13.4572,
+        "chg1y": 55.8013,
+        "price_btc": 0.01486696,
+        "chg7d_btc": -2.6547,
+        "chg30d_btc": -13.4572
       },
       {
         "symbol": "AAVE",
         "name": "Aave",
         "note": null,
         "vs_btc_focus": false,
-        "price": 95.21,
-        "mcap": 1470440338,
-        "chg24h": -0.94951,
-        "chg7d": 2.0843,
-        "chg30d": -7.5081,
-        "chg1y": -47.4762,
-        "price_btc": 0.00204934,
-        "chg7d_btc": 2.0843,
-        "chg30d_btc": -7.5081
+        "price": 96.95,
+        "mcap": 1497763035,
+        "chg24h": 1.09392,
+        "chg7d": 7.8472,
+        "chg30d": -4.412,
+        "chg1y": -46.5218,
+        "price_btc": 0.00205419,
+        "chg7d_btc": 7.8472,
+        "chg30d_btc": -4.412
       },
       {
         "symbol": "ONDO",
         "name": "Ondo",
         "note": null,
         "vs_btc_focus": false,
-        "price": 0.21838,
-        "mcap": 1063310903,
-        "chg24h": -2.78047,
-        "chg7d": 0.6997,
-        "chg30d": -25.2512,
-        "chg1y": -44.7927,
-        "price_btc": 4.7e-06,
-        "chg7d_btc": 0.6997,
-        "chg30d_btc": -25.2512
+        "price": 0.222464,
+        "mcap": 1083662659,
+        "chg24h": 0.21822,
+        "chg7d": 4.5026,
+        "chg30d": -23.4199,
+        "chg1y": -44.0304,
+        "price_btc": 4.71e-06,
+        "chg7d_btc": 4.5026,
+        "chg30d_btc": -23.4199
       },
       {
         "symbol": "MORPHO",
@@ -251,74 +251,74 @@
         "note": null,
         "vs_btc_focus": false,
         "price": 1.74,
-        "mcap": 1233264869,
-        "chg24h": 5.91842,
-        "chg7d": 31.6151,
-        "chg30d": 6.5485,
-        "chg1y": 42.4937,
-        "price_btc": 3.74e-05,
-        "chg7d_btc": 31.6151,
-        "chg30d_btc": 6.5485
+        "mcap": 1236461122,
+        "chg24h": 3.35745,
+        "chg7d": 34.0538,
+        "chg30d": 10.7688,
+        "chg1y": 43.2168,
+        "price_btc": 3.692e-05,
+        "chg7d_btc": 34.0538,
+        "chg30d_btc": 10.7688
       },
       {
         "symbol": "AERO",
         "name": "Aerodrome",
         "note": null,
         "vs_btc_focus": false,
-        "price": 0.414588,
-        "mcap": 71085011,
-        "chg24h": 7.31961,
-        "chg7d": 20.0052,
-        "chg30d": 1.4776,
-        "chg1y": -19.0875,
-        "price_btc": 8.92e-06,
-        "chg7d_btc": 20.0052,
-        "chg30d_btc": 1.4776
+        "price": 0.425172,
+        "mcap": 72908809,
+        "chg24h": 6.8761,
+        "chg7d": 23.9522,
+        "chg30d": 2.6066,
+        "chg1y": -16.9092,
+        "price_btc": 9.01e-06,
+        "chg7d_btc": 23.9522,
+        "chg30d_btc": 2.6066
       },
       {
         "symbol": "CFG",
         "name": "Centrifuge",
         "note": null,
         "vs_btc_focus": false,
-        "price": 0.052965,
+        "price": 0.053769,
         "mcap": 0.0,
-        "chg24h": -3.7413,
-        "chg7d": 12.4607,
-        "chg30d": -10.3299,
-        "chg1y": -59.6772,
+        "chg24h": -2.48169,
+        "chg7d": 15.2983,
+        "chg30d": -7.675,
+        "chg1y": -57.8173,
         "price_btc": 1.14e-06,
-        "chg7d_btc": 12.4607,
-        "chg30d_btc": -10.3299
+        "chg7d_btc": 15.2983,
+        "chg30d_btc": -7.675
       },
       {
         "symbol": "EVA",
         "name": "EverValue Coin",
         "note": "Lastreado em WBTC com burn vault — a leitura relevante é EVA/BTC.",
         "vs_btc_focus": true,
-        "price": 28.46,
+        "price": 28.95,
         "mcap": 0.0,
-        "chg24h": -1.88095,
-        "chg7d": -5.7776,
-        "chg30d": -20.9745,
-        "chg1y": 3.7834,
-        "price_btc": 0.00061364,
-        "chg7d_btc": -5.7776,
-        "chg30d_btc": -20.9745
+        "chg24h": -0.41175,
+        "chg7d": -0.8278,
+        "chg30d": -19.2811,
+        "chg1y": 5.2827,
+        "price_btc": 0.00061312,
+        "chg7d_btc": -0.8278,
+        "chg30d_btc": -19.2811
       }
     ],
     "dominance": {
-      "btc": 54.14711842154164,
-      "eth": 10.93876031513136
+      "btc": 54.28087593794807,
+      "eth": 10.96163860466977
     },
-    "total_mcap": 1724161640243.4585,
-    "total_mcap_chg24h": -5.490384303958469
+    "total_mcap": 1741593447764.2273,
+    "total_mcap_chg24h": -4.488514079562696
   },
   "derivatives": {
-    "funding_rate_pct": 0.00275976193796,
-    "next_funding": "1797782400000",
-    "open_interest_btc": 31634.413000000117,
-    "open_interest_usd": 1469057851.5418055,
-    "mark_price": 46437.3
+    "funding_rate_pct": 0.00333394756267,
+    "next_funding": "1797811200000",
+    "open_interest_btc": 30277.6924000001,
+    "open_interest_usd": 1405357259.3614447,
+    "mark_price": 46553.4
   },
   "fear_greed": {
     "value": 13,
@@ -326,7 +326,7 @@
     "previous": 12
   },
   "altseason": {
-    "value": 56.0,
+    "value": 58.0,
     "source": "CMC (top 100)",
     "note": "0-25 temporada do BTC · 75-100 temporada de alts"
   },
@@ -839,7 +839,7 @@
       "kind": "commodity"
     }
   ],
-  "us_market_ts": "2026-12-20T04:21:47.815006+00:00",
+  "us_market_ts": "2026-12-20T14:01:16.838785+00:00",
   "onchain_links": [
     {
       "label": "STH-SOPR (curto prazo)",
@@ -868,12 +868,12 @@
       {
         "tag": "ciclo",
         "temp": "frio",
-        "texto": "CBBI em 19/100 — zona historicamente fria, associada a fundos de ciclo."
+        "texto": "CBBI em 20/100 — zona historicamente fria, associada a fundos de ciclo."
       },
       {
         "tag": "preço",
         "temp": "frio",
-        "texto": "Múltiplo de Mayer em 0.67 (<1): preço abaixo da média de 200 dias, território historicamente barato."
+        "texto": "Múltiplo de Mayer em 0.68 (<1): preço abaixo da média de 200 dias, território historicamente barato."
       },
       {
         "tag": "momentum",
@@ -889,11 +889,11 @@
     "disclaimer": "Leitura descritiva dos dados, não recomendação de compra ou venda."
   },
   "network": {
-    "block_height": 980896,
-    "hashrate": 924130302329080300000,
+    "block_height": 980934,
+    "hashrate": 919017648968780900000,
     "difficulty": 134676186573113.9,
-    "difficulty_change_pct": -2.821443432428683,
-    "blocks_to_retarget": 896,
+    "difficulty_change_pct": -2.805964141354844,
+    "blocks_to_retarget": 858,
     "fee_fast": 2,
     "fee_economy": 1
   },
@@ -937,11 +937,11 @@
     },
     "Ações EUA (FMP)": {
       "ok": true,
-      "detail": "cache (economia de quota)"
+      "detail": "ok"
     },
     "ETFs EUA (FMP)": {
       "ok": true,
-      "detail": "cache (economia de quota)"
+      "detail": "ok"
     }
   }
 }
