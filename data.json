@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T06:00:12.217331+00:00",
-  "generated_at_br": "01/01/2027 03:00",
+  "generated_at": "2027-01-01T09:59:51.686911+00:00",
+  "generated_at_br": "01/01/2027 06:59",
   "cbbi": {
     "confidence": {
       "label": "CBBI (confiança de topo)",
@@ -127,16 +127,16 @@
     "last_halving": "2024-04-20",
     "days_since_halving": 986,
     "next_halving_block": 1050000,
-    "blocks_to_halving": 67417,
+    "blocks_to_halving": 67393,
     "est_next_halving": "2028-04-13"
   },
   "market": null,
   "derivatives": {
-    "funding_rate_pct": 0.00527654784471,
-    "next_funding": "1798819200000",
-    "open_interest_btc": 34367.955500000135,
-    "open_interest_usd": 1689188449.6205568,
-    "mark_price": 49154.3
+    "funding_rate_pct": 0.00099662618203,
+    "next_funding": "1798848000000",
+    "open_interest_btc": 35010.045600000165,
+    "open_interest_usd": 1731981965.8776083,
+    "mark_price": 49473.2
   },
   "fear_greed": {
     "value": 19,
@@ -703,12 +703,12 @@
     "disclaimer": "Leitura descritiva dos dados, não recomendação de compra ou venda."
   },
   "network": {
-    "block_height": 982583,
-    "hashrate": 983376939732825500000,
+    "block_height": 982607,
+    "hashrate": 985485854512911500000,
     "difficulty": 126670117964737.3,
-    "difficulty_change_pct": 9.215770095288,
-    "blocks_to_retarget": 1225,
-    "fee_fast": 1,
+    "difficulty_change_pct": 8.929020373019592,
+    "blocks_to_retarget": 1201,
+    "fee_fast": 2,
     "fee_economy": 1
   },
   "macro": null,
@@ -751,11 +751,11 @@
     },
     "Ações EUA (FMP)": {
       "ok": true,
-      "detail": "ok"
+      "detail": "cache (economia de quota)"
     },
     "ETFs EUA (FMP)": {
       "ok": true,
-      "detail": "ok"
+      "detail": "cache (economia de quota)"
     }
   }
 }
